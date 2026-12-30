@@ -10,21 +10,4 @@ public class Person {
         this.name = name;
         this.birthday = birthday;
     }
-
-    public String getName() {
-        return name;
-    }
-
-    public LocalDate getBirthday() {
-        return birthday;
-    }
-
-    public int age(){
-        return (int) toYears(LocalDate.now().toEpochDay() - birthday.toEpochDay());
-    }
-
-    private long toYears(long days) {
-        return days / 365 ;
-    }
-
 }
