@@ -10,4 +10,12 @@ public class Person {
         this.name = name;
         this.birthday = birthday;
     }
+
+    public String getName() {
+        return name;
+    }
+
+    public LocalDate getBirthday() {
+        return birthday;
+    }
 }
