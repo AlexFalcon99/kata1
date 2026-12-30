@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 build/
 out/
 bin/
@@ -7,13 +8,23 @@ target/
 *.war
 *.log
 
+=======
+target/
+>>>>>>> 1f940bc21051688d017b293f2c9f73fe4776393c
 !.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
 .kotlin
 
 ### IntelliJ IDEA ###
+<<<<<<< HEAD
 .idea/
+=======
+.idea/modules.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/libraries/
+>>>>>>> 1f940bc21051688d017b293f2c9f73fe4776393c
 *.iws
 *.iml
 *.ipr
@@ -33,6 +44,10 @@ target/
 /dist/
 /nbdist/
 /.nb-gradle/
+<<<<<<< HEAD
+=======
+build/
+>>>>>>> 1f940bc21051688d017b293f2c9f73fe4776393c
 !**/src/main/**/build/
 !**/src/test/**/build/
 
